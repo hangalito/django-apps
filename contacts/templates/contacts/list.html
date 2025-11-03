@@ -23,7 +23,7 @@
         <td>{{ contact.surname }}</td>
         <td>{{ contact.tel }}</td>
         <td>{{ contact.email }}</td>
-        <td><a href="#" class="btn">Details</a></td>
+        <td><a href="{{ contact.get_absolute_url }}" class="btn">Details</a></td>
     </tr>
     {% endfor %}
     </tbody>

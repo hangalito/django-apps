@@ -1,6 +1,6 @@
-from django.core.paginator import EmptyPage, PageNotAnInteger, Paginator
 from django.contrib.auth.decorators import login_required
-from django.shortcuts import render
+from django.core.paginator import EmptyPage, PageNotAnInteger, Paginator
+from django.shortcuts import render, get_object_or_404
 
 from .models import Contact
 
@@ -28,4 +28,17 @@ def contact_list_view(request):
             'paginator': paginator,
             'contacts_showing': contacts_showing,
         }
+    )
+
+
+@login_required
+def contact_detail_view(request, contact_id):
+    contact = get_object_or_404(
+        Contact,
+        id=contact_id,
+        author=request.user
+    )
+    return render(
+        request, 'contacts/detail.html',
+        {'contact': contact}
     )
