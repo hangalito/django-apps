@@ -1,0 +1,45 @@
+{% extends 'contacts/base.html' %}
+
+{% block content %}
+<h1>My contacts</h1>
+
+<table>
+    <thead>
+        <tr>
+            <td colspan="5">Showing {{ contacts_showing }} of {{ paginator.count }}</td>
+        </tr>
+        <tr>
+            <th>Name</th>
+            <th>Surname</th>
+            <th>Phone number</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for contact in contacts %}
+    <tr>
+        <td>{{ contact.name }}</td>
+        <td>{{ contact.surname }}</td>
+        <td>{{ contact.tel }}</td>
+        <td>{{ contact.email }}</td>
+        <td><a href="#" class="btn">Details</a></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="5">
+                {% if contacts.has_previous %}
+                <a href="{% querystring page=contacts.previous_page_number %}" class="btn">Previous</a>
+                {% endif %}
+                Page {{ contacts.number }} of {{ paginator.num_pages }}
+                {% if contacts.has_next %}
+                <a href="{% querystring page=contacts.next_page_number %}" class="btn">Next</a>
+                {% endif %}
+            </td>
+        </tr>
+    </tfoot>
+</table>
+
+{% endblock %}

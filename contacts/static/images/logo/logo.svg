@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="172.38185"
+   height="29.152344"
+   viewBox="0 0 172.38185 29.152344"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer4"
+     transform="translate(-4.6445341,-75.423827)">
+    <g
+       id="g4"
+       transform="matrix(0.85899038,0,0,0.85899038,-1.4855619,68.68084)"
+       style="display:inline">
+      <g
+         id="layer3"
+         style="display:inline"
+         transform="matrix(0.34023363,0,0,0.34023363,4.7083544,5.1791009)">
+        <g
+           id="g2">
+          <path
+             style="opacity:0.75;fill:#80b3ff;stroke:#80b3ff;stroke-width:0.892724;stroke-miterlimit:2;stroke-dasharray:none"
+             id="path2-8"
+             d="M -9.8818359,-101.21263 A 47.357742,46.146454 0 0 1 -56.840268,-55.067818 47.357742,46.146454 0 0 1 -104.59059,-100.43447"
+             transform="matrix(-0.99993231,-0.01163544,0.01225439,-0.99992491,0,0)" />
+          <ellipse
+             style="opacity:0.75;fill:#80b3ff;stroke:#80b3ff;stroke-width:0.854249;stroke-miterlimit:2;stroke-dasharray:none"
+             id="path1-2"
+             cx="58.330021"
+             cy="26.719683"
+             rx="17.323273"
+             ry="17.322193" />
+        </g>
+      </g>
+      <g
+         id="layer1"
+         style="display:inline"
+         transform="matrix(0.34023363,0,0,0.34023363,4.7083544,5.1791009)">
+        <g
+           id="g3">
+          <path
+             style="opacity:0.75;fill:#5599ff;stroke:#5599ff;stroke-width:1;stroke-miterlimit:2;stroke-dasharray:none"
+             id="path2"
+             d="M -8.9162254,-107.12994 A 52.365807,52.365807 0 0 1 -60.840495,-54.765991 52.365807,52.365807 0 0 1 -113.64039,-106.24689"
+             transform="rotate(-179.31582)" />
+          <circle
+             style="opacity:0.75;fill:#5599ff;stroke:#5599ff;stroke-width:1;stroke-miterlimit:2;stroke-dasharray:none"
+             id="path1"
+             cx="60"
+             cy="28.628231"
+             r="20.27833" />
+        </g>
+      </g>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:35.9982px;line-height:0;font-family:'Bauhaus 93';-inkscape-font-specification:'Bauhaus 93, ';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.75;fill:#80b3ff;stroke:#80b3ff;stroke-width:1.49992;stroke-miterlimit:2;stroke-dasharray:none"
+       x="109.42778"
+       y="102.86936"
+       id="text4"><tspan
+         id="tspan4"
+         x="109.42778"
+         y="102.86936"
+         style="font-style:italic;font-variant:normal;font-weight:800;font-stretch:normal;font-size:35.9982px;line-height:0;font-family:'Uni Neue-Trial';-inkscape-font-specification:'Uni Neue-Trial Ultra-Bold Italic';text-align:center;text-anchor:middle;stroke-width:1.49992">Contacts</tspan></text>
+  </g>
+</svg>
