@@ -1,3 +1,28 @@
+from django.conf import settings
 from django.db import models
 
-# Create your models here.
+
+class Contact(models.Model):
+    author = models.ForeignKey(
+        settings.AUTH_USER_MODEL,
+        related_name='contacts',
+        on_delete=models.CASCADE,
+    )
+    name = models.CharField(max_length=45)
+    surname = models.CharField(max_length=45)
+    tel = models.CharField(max_length=15)
+    email = models.CharField(max_length=200)
+    birthdate = models.DateField(blank=True, null=True)
+    created = models.DateTimeField(auto_now_add=True)
+    updated = models.DateTimeField(auto_now=True)
+    notes = models.TextField(blank=True, null=True)
+
+    class Meta:
+        ordering = ['name', 'surname', '-created']
+        indexes = [
+            models.Index(fields=['tel', 'email']),
+        ]
+
+    def __str__(self):
+        return f'{self.name} {self.surname}'
+
