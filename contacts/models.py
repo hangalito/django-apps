@@ -11,7 +11,7 @@ class Contact(models.Model):
     name = models.CharField(max_length=45)
     surname = models.CharField(max_length=45)
     tel = models.CharField(max_length=15)
-    email = models.CharField(max_length=200)
+    email = models.CharField(max_length=200, blank=True, null=True)
     birthdate = models.DateField(blank=True, null=True)
     created = models.DateTimeField(auto_now_add=True)
     updated = models.DateTimeField(auto_now=True)
@@ -25,4 +25,3 @@ class Contact(models.Model):
 
     def __str__(self):
         return f'{self.name} {self.surname}'
-
