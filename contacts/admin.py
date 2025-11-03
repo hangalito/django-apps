@@ -6,7 +6,7 @@ from .models import Contact
 class ContactAdmin(admin.ModelAdmin):
     list_display = ['name', 'surname', 'tel', 'email', 'birthdate', 'updated']
     list_filter = ['author', 'created']
-    searc_fields = ['name', 'surname', 'tel', 'email']
+    search_fields = ['name', 'surname', 'tel', 'email']
     raw_id_fields = ['author']
     date_hierarchy = 'created'
     ordering = ['name', 'surname', '-created']
